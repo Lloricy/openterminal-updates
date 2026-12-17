@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0",
-  "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v3.0.0/Vantage-Setup-3.0.0.exe",
-  "sha256": "7a7df3c1a91a8a95bef61210f5a1c4fb3d93e9ac43c5f9f6b8a3dd6dbe231d03",
-  "changelog": "Vantage 3.0.0: nama dan logo baru Mata Dunia, tampilan dirombak total sesuai design (gelap graphite aksen amber, icon rail), 51 layar modul Fincept non-AI + Indonesia, AI ranking, Live Earth, trafik/CCTV, katalog 204 konektor (132 teruji live, 62 butuh key gratis, status jujur), 23 broker paper, first-run setup dan tombol Update.",
+  "version": "3.0.1",
+  "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v3.0.1/Vantage-Setup-3.0.1.exe",
+  "sha256": "ee10e6a8abe1037ee420e0bb1f0fed0a7a3a058ee6d479481291cb29e6e378e3",
+  "changelog": "Vantage 3.0.1: logo Puncak, tampilan dirombak total sesuai design (gelap graphite aksen amber, icon rail), 51 layar modul Fincept non-AI + Indonesia, AI ranking, Live Earth, trafik/CCTV, katalog 204 konektor (132 teruji live, 62 butuh key gratis, status jujur), 23 broker paper, perbaikan tombol Update.",
   "releasedAt": "2026-12-17"
 }
