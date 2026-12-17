@@ -1,7 +1,7 @@
 {
-  "version": "3.1.1",
-  "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v3.1.1/Vantage-Setup-3.1.1.exe",
-  "sha256": "15d434d86aed8a44af05d71c1359ee4e75790060bcba44b6d3ab1e695ce360f7",
-  "changelog": "Vantage 3.1.1: update menimpa otomatis tanpa wizard (install senyap di folder yang sama, aplikasi terbuka lagi sendiri). Live Earth God's Eye View lengkap, berita urut dari paling baru, logo Puncak.",
+  "version": "3.1.2",
+  "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v3.1.2/Vantage-Setup-3.1.2.exe",
+  "sha256": "fa3f8a13019e7bde27c2107ad3104ee2a92c4f91d9a39715d7d05ab0f6be370c",
+  "changelog": "Vantage 3.1.2: installer mendeteksi instalasi yang sudah ada dan menimpa otomatis tanpa wizard di folder yang sama, aplikasi terbuka lagi sendiri. Live Earth God's Eye View lengkap, logo Puncak.",
   "releasedAt": "2026-12-17"
 }
