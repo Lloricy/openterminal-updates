@@ -1,7 +1,7 @@
 {
-  "version": "3.0.1",
-  "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v3.0.1/Vantage-Setup-3.0.1.exe",
-  "sha256": "ee10e6a8abe1037ee420e0bb1f0fed0a7a3a058ee6d479481291cb29e6e378e3",
-  "changelog": "Vantage 3.0.1: logo Puncak, tampilan dirombak total sesuai design (gelap graphite aksen amber, icon rail), 51 layar modul Fincept non-AI + Indonesia, AI ranking, Live Earth, trafik/CCTV, katalog 204 konektor (132 teruji live, 62 butuh key gratis, status jujur), 23 broker paper, perbaikan tombol Update.",
+  "version": "3.1.0",
+  "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v3.1.0/Vantage-Setup-3.1.0.exe",
+  "sha256": "6dacd881a2ce5e354b280569017145006d2269fe675e95778df0dbc6cd56beaa",
+  "changelog": "Vantage 3.1.0: Live Earth sekarang God's Eye View lengkap (MIT, Bilawal Sidhu) tertanam total — globe Cesium, pesawat, kapal, satelit, CCTV publik, cuaca, FLIR/NVG/CRT, cockpit, tracking, HUD, street level, viewshed, panel POWER UP untuk key opsional, mode tanpa key jalan. Berita diurutkan dari yang paling baru, cache 5 menit. Logo Puncak.",
   "releasedAt": "2026-12-17"
 }
