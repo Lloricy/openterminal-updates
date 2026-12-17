@@ -1,7 +1,7 @@
 {
-  "version": "2.1.0",
-  "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v2.1.0/OpenTerminal-Setup-2.1.0.exe",
-  "sha256": "48f771e731b1c078b7d5b266834229216f0d1724107201c2e6afceb8f437cb17",
-  "changelog": "OpenTerminal 2.1.0: installer dengan pilihan folder, penyiapan pertama yang mengunduh perlengkapan data dari 23 sumber, tombol Update di dalam aplikasi, branding OpenTerminal.",
+  "version": "3.0.0",
+  "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v3.0.0/Vantage-Setup-3.0.0.exe",
+  "sha256": "7a7df3c1a91a8a95bef61210f5a1c4fb3d93e9ac43c5f9f6b8a3dd6dbe231d03",
+  "changelog": "Vantage 3.0.0: nama dan logo baru Mata Dunia, tampilan dirombak total sesuai design (gelap graphite aksen amber, icon rail), 51 layar modul Fincept non-AI + Indonesia, AI ranking, Live Earth, trafik/CCTV, katalog 204 konektor (132 teruji live, 62 butuh key gratis, status jujur), 23 broker paper, first-run setup dan tombol Update.",
   "releasedAt": "2026-12-17"
 }
