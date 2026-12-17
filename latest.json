@@ -1,7 +1,7 @@
 {
-  "version": "3.1.0",
-  "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v3.1.0/Vantage-Setup-3.1.0.exe",
-  "sha256": "6dacd881a2ce5e354b280569017145006d2269fe675e95778df0dbc6cd56beaa",
-  "changelog": "Vantage 3.1.0: Live Earth sekarang God's Eye View lengkap (MIT, Bilawal Sidhu) tertanam total — globe Cesium, pesawat, kapal, satelit, CCTV publik, cuaca, FLIR/NVG/CRT, cockpit, tracking, HUD, street level, viewshed, panel POWER UP untuk key opsional, mode tanpa key jalan. Berita diurutkan dari yang paling baru, cache 5 menit. Logo Puncak.",
+  "version": "3.1.1",
+  "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v3.1.1/Vantage-Setup-3.1.1.exe",
+  "sha256": "15d434d86aed8a44af05d71c1359ee4e75790060bcba44b6d3ab1e695ce360f7",
+  "changelog": "Vantage 3.1.1: update menimpa otomatis tanpa wizard (install senyap di folder yang sama, aplikasi terbuka lagi sendiri). Live Earth God's Eye View lengkap, berita urut dari paling baru, logo Puncak.",
   "releasedAt": "2026-12-17"
 }
