@@ -1,0 +1,7 @@
+{
+  "version": "2.1.0",
+  "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v2.1.0/OpenTerminal-Setup-2.1.0.exe",
+  "sha256": "48f771e731b1c078b7d5b266834229216f0d1724107201c2e6afceb8f437cb17",
+  "changelog": "OpenTerminal 2.1.0: installer dengan pilihan folder, penyiapan pertama yang mengunduh perlengkapan data dari 23 sumber, tombol Update di dalam aplikasi, branding OpenTerminal.",
+  "releasedAt": "2026-12-17"
+}
