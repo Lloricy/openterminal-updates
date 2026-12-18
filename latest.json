@@ -1,7 +1,7 @@
 {
-  "version": "3.1.2",
-  "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v3.1.2/Vantage-Setup-3.1.2.exe",
-  "sha256": "fa3f8a13019e7bde27c2107ad3104ee2a92c4f91d9a39715d7d05ab0f6be370c",
-  "changelog": "Vantage 3.1.2: installer mendeteksi instalasi yang sudah ada dan menimpa otomatis tanpa wizard di folder yang sama, aplikasi terbuka lagi sendiri. Live Earth God's Eye View lengkap, logo Puncak.",
-  "releasedAt": "2026-12-17"
+  "version": "4.0.0",
+  "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v4.0.0/Vantage-Setup-4.0.0.exe",
+  "sha256": "fdbde628a81bf297b67789fd3116240c22f2cb7b244bdb68b6d133787195a449",
+  "changelog": "Vantage 4.0.0 update sangat besar: News konsol Google News Indonesia + 13 media + reader + sentimen lexicon + hot-list; DBnomics/World Bank/FRED explorer + nowcast momentum Indonesia; panel Indonesia kurs BI/BMKG/PVMBG; IDX screener 49 saham + SEC EDGAR insider/13F; OSINT OpenSanctions/OONI/radio; AI cross-check harga models.dev vs litellm + Epoch ECI + GitHub trending; Alam FIRMS/OpenAQ/GDACS/ECMWF; Live Earth rebrand Vantage tanpa branding God Eye, keys aman di userData, ikon lokal. Installer menimpa otomatis tanpa wizard.",
+  "releasedAt": "2026-12-18"
 }
