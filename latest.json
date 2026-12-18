@@ -1,7 +1,1 @@
-{
-  "version": "5.0.0",
-  "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v5.0.0/Vantage-Setup-5.0.0.exe",
-  "sha256": "a71cadee063b6aba7802bd611efb2c4ab5a48ac78d48202a01dfe05ffd1d3c65",
-  "changelog": "Vantage Beta 0.9 (internal 5.0.0): layar pilihan Vantage Info / Vantage Terminal. Terminal institusional TradingView x opentern: 55 indikator profesional tanpa batas, footprint/absorption/DOM/heatmap likuiditas crypto asli, POC/VAH/VAL, preset scalp/swing 16, event+news per pair dengan drill-down full-text, breakdown pair, tema/warna/layout/workspace bisa diubah, panel resize/sembunyi, fullscreen F11, logo Puncak di semua tempat, source Info baru COT/GEX/BIS-trade/kualitas udara. Installer menimpa otomatis tanpa wizard.",
-  "releasedAt": "2026-12-18"
-}
+{"version": "5.8.0", "severity": "minor", "url": "https://github.com/lloricnux-cmyk/openterminal-updates/releases/download/v5.8.0/Vantage-Setup-5.8.0.exe", "sha256": "1f907a9692a31bf023574ce2c7cd9fcc0a3609612787abbc858c30ab374b8909", "releasedAt": "2026-12-18", "changelog": "Vantage Beta 0.9.8: launcher VDASHBOARD/VTERMINAL, notifikasi update minor/major di launcher, brand VANTAGE + logo Puncak, SMC/CHoCH satu klik, 1.887 pair, orderbook, heatmap, simbol mengganti teks, panel Pengaturan. Masih beta."}
